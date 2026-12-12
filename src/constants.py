@@ -1,0 +1,3 @@
+VAL_RATIO = 0.1
+MOMENTUM = 0.9
+CROP_SCALE = (0.5, 1.0)
